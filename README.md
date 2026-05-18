@@ -47,7 +47,7 @@ And corresponds to the dependency syntax trees in different languages:
 
 # Reference
 
-If you use this dataset, please cite our article:
+If you use this dataset, please cite our [article](https://universaldependencies.org/udw26/papers/7_Paper.pdf):
 
 ```
 @inproceedings{heinecke2026-PUD,
@@ -55,6 +55,7 @@ If you use this dataset, please cite our article:
   booktitle = {Ninth Workshop on Universal Dependencies @ LREC 2026},
   title = {{Syntax is the Key to Semantics: Universal Dependencies and Abstract Meaning Representation}},
   year = {2026},
-  address = {Palma de Mallorca, Spain}
+  address = {Palma de Mallorca, Spain},
+  url = {https://universaldependencies.org/udw26/papers/7_Paper.pdf}
 }
 ```
